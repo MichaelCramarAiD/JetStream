@@ -1,4 +1,4 @@
-nltk==3.8.1
+nltk==3.10.4
 evaluate
 rouge-score
 transformers
